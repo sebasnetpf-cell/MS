@@ -33,9 +33,10 @@ panel.addEventListener('change', async event => {
     } else if (input.dataset.target === 'poster') {
       document.querySelector('video').poster = data;
     } else {
-      const image = document.querySelector(input.dataset.target);
-      image.src = data;
-      image.alt = 'Imagen seleccionada para Nexo';
+      document.querySelectorAll(input.dataset.target).forEach(image => {
+        image.src = data;
+        image.alt = input.dataset.target === '.brand-mark' ? 'Logo de Agencia Nexo' : 'Imagen seleccionada para Nexo';
+      });
     }
     status.textContent = 'Cambio aplicado. Descarga la página para conservarlo; al cerrar se pierde.';
   } catch (error) { status.textContent = error.message; }
@@ -43,7 +44,7 @@ panel.addEventListener('change', async event => {
 document.querySelector('#download-page').addEventListener('click', () => {
   const copy = document.documentElement.cloneNode(true);
   copy.querySelector('#editor').remove();
-  copy.querySelectorAll('script').forEach(node => node.remove());
+  copy.querySelectorAll('script[data-editor]').forEach(node => node.remove());
   copy.querySelectorAll('[contenteditable]').forEach(node => node.removeAttribute('contenteditable'));
   const blob = new Blob(['<!doctype html>\n' + copy.outerHTML], {type:'text/html;charset=utf-8'});
   const url = URL.createObjectURL(blob);

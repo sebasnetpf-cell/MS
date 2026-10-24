@@ -1,23 +1,28 @@
-# Nexo — web de agencia
+# Agencia Nexo
 
-Sitio estático en español, adaptable a móvil, sin dependencias de compilación.
+Web estática en español, con identidad negro/blanco/azul y recursos visuales locales.
 
-## Ejecutar localmente
+![Vista de la nueva portada de Nexo](assets/vista-previa.png)
 
-Desde `/workspace/MS`:
+## Ver y editar
 
-```sh
-python3 -m http.server 8000 --bind 127.0.0.1
-```
+Descarga el repositorio desde GitHub: Code → Download ZIP. Descomprime y abre `index.html` para consultar la web, o `editar.html` para personalizarla. El editor incorpora las imágenes y estilos en el propio archivo: permite subir el logo original, fotos y video, editar textos y descargar un HTML actualizado. Los cambios no se guardan automáticamente ni se envían a GitHub.
 
-Abrir `index.html` directamente también permite consultar la página.
+También puedes ejecutar `python3 -m http.server 8000 --bind 127.0.0.1` desde el repositorio.
 
-## Contenido pendiente
+## Actualizar el editor
 
-Los tres paquetes son una propuesta editorial: confirmar nombres, alcance y precios antes de publicar. Incorporar las marcas reales y sus logotipos autorizados, sustituir los medios de referencia por fotos y videos propios y completar el canal de contacto. No se han atribuido clientes ni resultados a la agencia.
+Después de cambiar `index.html`, `styles.css`, `app.js`, `editor.js` o las imágenes, ejecuta `python3 build_editor.py`.
 
-La imagen de referencia generada con IA se incluye localmente en `assets/estudio-nexo.png`; el video de muestra CC0 procede de MDN. Las tipografías se cargan desde Google Fonts, con fuentes alternativas locales. Estos recursos requieren conexión. No hay formulario, seguimiento, pagos ni backend.
+## Contenido y límites
 
-## Personalizar con imágenes y video
+- El símbolo del logo es una aproximación vectorial al adjunto de referencia; reemplázalo por el archivo original desde el editor. No es el original exacto.
+- Las dos imágenes conceptuales fueron generadas con IA. No son trabajos de clientes ni oficinas reales. El video es una muestra CC0 externa de MDN.
+- Los paquetes son propuestas, con precios y entregables pendientes de confirmar. Marcas, resultados y contacto todavía no proporcionados.
+- El formulario descarga un brief local. No envía datos y no requiere backend.
+- La investigación de 20 referentes está registrada en `research/ANALISIS.md`; todos los accesos fueron bloqueados por red. No se presenta como una comparación visual completada.
+- El sitio no está desplegado. Subir a GitHub no activa GitHub Pages automáticamente.
 
-Abre `editar.html` en el navegador. Es un editor autocontenido con una imagen de referencia incluida. Carga fotos JPG/PNG/WebP, un video MP4/WebM y edita los textos pulsándolos. Pulsa **Descargar mi página** antes de cerrar: los cambios viven en la sesión y no se envían a GitHub. El HTML descargado incluye las imágenes, el video seleccionado y los estilos. Las fuentes y el video de muestra requieren internet si no se sustituyen. El archivo exportado no incluye el panel de edición.
+## Validación realizada
+
+Pruebas en Chromium: imágenes cargadas y sin desbordamiento horizontal a 1440, 768, 390 y 320 px; selección de paquete; descarga del brief; cambio de logo; edición de texto; exportación HTML y reapertura con imágenes incluidas y selección de paquete funcional. Sin errores JavaScript durante estas pruebas.

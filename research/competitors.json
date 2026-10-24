@@ -1,0 +1,122 @@
+[
+  {
+    "agency": "DEPT",
+    "url": "https://www.deptagency.com/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "visual_review": false
+  },
+  {
+    "agency": "Media.Monks",
+    "url": "https://www.monks.com/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "visual_review": false
+  },
+  {
+    "agency": "AKQA",
+    "url": "https://www.akqa.com/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "visual_review": false
+  },
+  {
+    "agency": "Huge",
+    "url": "https://www.hugeinc.com/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "visual_review": false
+  },
+  {
+    "agency": "R/GA",
+    "url": "https://www.rga.com/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "visual_review": false
+  },
+  {
+    "agency": "Instrument",
+    "url": "https://www.instrument.com/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "visual_review": false
+  },
+  {
+    "agency": "BASIC/DEPT",
+    "url": "https://www.basicagency.com/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "visual_review": false
+  },
+  {
+    "agency": "Work & Co",
+    "url": "https://work.co/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "visual_review": false
+  },
+  {
+    "agency": "COLLINS",
+    "url": "https://www.wearecollins.com/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "visual_review": false
+  },
+  {
+    "agency": "Pentagram",
+    "url": "https://www.pentagram.com/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "visual_review": false
+  },
+  {
+    "agency": "Ogilvy",
+    "url": "https://www.ogilvy.com/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "visual_review": false
+  },
+  {
+    "agency": "VML",
+    "url": "https://www.vml.com/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "visual_review": false
+  },
+  {
+    "agency": "Wieden+Kennedy",
+    "url": "https://www.wk.com/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "visual_review": false
+  },
+  {
+    "agency": "Droga5",
+    "url": "https://droga5.com/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "visual_review": false
+  },
+  {
+    "agency": "Dentsu Creative",
+    "url": "https://www.dentsucreative.com/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "visual_review": false
+  },
+  {
+    "agency": "Jung von Matt",
+    "url": "https://www.jvm.com/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "visual_review": false
+  },
+  {
+    "agency": "Superside",
+    "url": "https://www.superside.com/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "visual_review": false
+  },
+  {
+    "agency": "NoGood",
+    "url": "https://nogood.io/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "visual_review": false
+  },
+  {
+    "agency": "WebFX",
+    "url": "https://www.webfx.com/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "visual_review": false
+  },
+  {
+    "agency": "SmartSites",
+    "url": "https://www.smartsites.com/",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden>",
+    "visual_review": false
+  }
+]
